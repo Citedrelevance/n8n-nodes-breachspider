@@ -21,7 +21,7 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/Citedrelevance/n8n-nodes-breachspider.git"
+		"url": "git+https://github.com/Citedrelevance/n8n-nodes-breachspider.git"
 	},
 	"scripts": {
 		"build": "n8n-node build",
