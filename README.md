@@ -50,6 +50,11 @@ Create a **BreachSpider API** credential with your API key (starts with `bs_live
 14-day trial key, at https://breachspider.com/developers. The key is sent as a Bearer token to
 `https://breachspider.com/api` only.
 
+## Free trial and plans
+
+[Start a free 14-day trial](https://breachspider.com/developers/start?from=github-n8n): 750 device checks, no card needed.
+Monthly plans cover every integration: [see plans and pricing](https://breachspider.com/developers/pricing).
+
 ## Compatibility
 
 Built with `@n8n/node-cli` 0.58 against `n8n-workflow` 2.49. Requires n8n 2.46.1 or later (uses `toPathSegment`).
