@@ -1,5 +1,7 @@
 # n8n-nodes-breachspider
 
+<p align="center"><img src="https://raw.githubusercontent.com/Citedrelevance/n8n-nodes-breachspider/main/assets/breachspider-logo-800w.jpg" alt="BreachSpider logo" width="400" height="225"></p>
+
 This is an n8n community node. It lets you use [BreachSpider](https://breachspider.com) in your n8n workflows.
 
 BreachSpider matches industrial (ICS/OT) and IT devices to the CVEs that affect their **exact firmware version**. It reads
